@@ -1,0 +1,10 @@
+{
+  "name": "weather-aware-truck-routing",
+  "private": true,
+  "scripts": {
+    "install:all": "node scripts/ensure-python.mjs && npm --prefix frontend install",
+    "build": "node scripts/ensure-python.mjs && npm --prefix frontend install && npm --prefix frontend run build && node scripts/python.mjs backend/manage.py migrate --noinput",
+    "test": "cd backend && python3 -m pytest -q",
+    "start": "node scripts/ensure-python.mjs && node scripts/serve.mjs"
+  }
+}

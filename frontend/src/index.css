@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+@media (min-width: 1024px) {
+  html,
+  body,
+  #root {
+    overflow: hidden;
+  }
+}
+
+body {
+  margin: 0;
+  background: #070b14;
+  color: #e8eefc;
+}
+
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  background: #0b1220;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.leaflet-control-attribution {
+  background: rgba(7, 11, 20, 0.75) !important;
+  color: #93a4c3 !important;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: #121b2e;
+  color: #e8eefc;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.4);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 14px;
+}
+
+.leaflet-popup-content {
+  margin: 12px 14px;
+  color: #e8eefc;
+}
+
+.leaflet-container a.leaflet-popup-close-button {
+  color: #93a4c3;
+}
+
+.leaflet-container a.leaflet-popup-close-button:hover {
+  color: #f8fafc;
+}
+
+.checkpoint-marker,
+.route-pin {
+  background: transparent;
+  border: 0;
+}
+
+.route-pin-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.45));
+}
+
+.route-pin-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 999px;
+  color: #071018;
+  font: 700 13px/28px "IBM Plex Sans", sans-serif;
+  text-align: center;
+  border: 2px solid #f8fafc;
+}
+
+.route-pin-stem {
+  width: 3px;
+  height: 10px;
+  margin-top: -1px;
+  border-radius: 99px;
+}
+
+input[type="range"] {
+  accent-color: #f5b942;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #2a3b5c;
+  border-radius: 99px;
+}
